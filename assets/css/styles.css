@@ -1,0 +1,40 @@
+/* ====== Theme ====== */
+:root{
+  --panca:#d72638; /* merah */
+  --panca-2:#273c75; /* aksen biru */
+}
+.bg-gradient-panca{
+  background: linear-gradient(90deg, var(--panca), #ff4d5a);
+}
+.text-panca{ color: var(--panca); }
+.btn-panca{
+  background: var(--panca);
+  color: #fff;
+  border: 0;
+}
+.btn-panca:hover{ opacity:.9; color:#fff; }
+.btn-outline-panca{
+  border:1px solid var(--panca);
+  color: var(--panca);
+  background: #fff;
+}
+.btn-outline-panca:hover{
+  background: var(--panca);
+  color:#fff;
+}
+.hero .preview-card{ border:1px dashed #e9ecef; }
+.feature-card{ border:1px solid #eee; }
+.nav-link.active{ font-weight: 700; text-decoration: underline; }
+/* ====== Fixed Footer ====== */
+body {
+  padding-bottom: 80px; /* Adjust based on footer height */
+}
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: white;
+  border-top: 1px solid #dee2e6;
+  z-index: 1000;
+}
